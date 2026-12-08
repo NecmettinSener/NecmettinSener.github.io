@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentKit Duo — 12 skills + one AGENTS.md for Claude Code and Codex</title>
+<meta name="description" content="12 production-grade skills and one shared AGENTS.md that work in both Claude Code and OpenAI Codex. Write your agent setup once. 3 skills free on GitHub.">
+<link rel="canonical" href="https://necmettinsener.github.io/agentkit.html">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Necmettin Şener">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="AgentKit Duo — 12 skills + one AGENTS.md for Claude Code and Codex">
+<meta property="og:description" content="12 production-grade skills and one shared AGENTS.md that work in both Claude Code and OpenAI Codex. Write your agent setup once. 3 skills free on GitHub.">
+<meta property="og:url" content="https://necmettinsener.github.io/agentkit.html">
+<meta property="og:image" content="https://necmettinsener.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LocalBusiness", "ProfessionalService"], "@id": "https://necmettinsener.github.io/#isletme", "name": "Necmettin Şener — IT, Ağ ve AI Otomasyonu", "url": "https://necmettinsener.github.io/", "email": "contact@nsener.com", "image": "https://necmettinsener.github.io/assets/og.png", "logo": "https://necmettinsener.github.io/favicon.svg", "description": "Bursa merkezli yerinde ağ/Wi-Fi kontrolü, IT desteği ve AI/otomasyon hizmetleri.", "address": {"@type": "PostalAddress", "addressLocality": "Bursa", "addressCountry": "TR"}, "areaServed": [{"@type": "City", "name": "Bursa"}, {"@type": "City", "name": "Yalova"}, {"@type": "City", "name": "Kocaeli"}], "founder": {"@type": "Person", "name": "Necmettin Şener"}, "knowsLanguage": ["tr", "en"], "sameAs": ["https://github.com/NecmettinSener", "https://dev.to/necmettinsener", "https://nsener.gumroad.com"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "AgentKit Duo", "description": "12 skills + one AGENTS.md for Claude Code and OpenAI Codex.", "url": "https://necmettinsener.github.io/agentkit.html", "brand": {"@type": "Brand", "name": "Necmettin Şener"}, "sameAs": ["https://nsener.gumroad.com/l/agentkit-duo", "https://github.com/NecmettinSener/agentkit-duo-free"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need both tools?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every skill works in either Claude Code or Codex. The “duo” part matters most if you use both."}}, {"@type": "Question", "name": "Where do the files go?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Code reads skills from ~/.claude/skills/ (user) or .claude/skills/ (project). Codex reads them from ~/.agents/skills/ or .agents/skills/. The included install scripts handle this, or you can copy the folders yourself."}}, {"@type": "Question", "name": "Why both a CLAUDE.md and an AGENTS.md?", "acceptedAnswer": {"@type": "Answer", "text": "Codex reads AGENTS.md. A one-line CLAUDE.md containing @AGENTS.md lets Claude Code read the same rules on every version and gives you a place for Claude-only notes."}}, {"@type": "Question", "name": "Can my team use it?", "acceptedAnswer": {"@type": "Answer", "text": "The license covers personal use and one team (one company or project group). Redistributing or reselling the kit is not allowed."}}, {"@type": "Question", "name": "What if it isn't useful?", "acceptedAnswer": {"@type": "Answer", "text": "14-day refund, no questions asked: reply to your Gumroad receipt within 14 days."}}, {"@type": "Question", "name": "Will skills make my agent infallible?", "acceptedAnswer": {"@type": "Answer", "text": "No. They make it more consistent, but you still review what your agent produces."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#icerik">Skip to content</a>
+<header class="top"><div class="in"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="#a78bfa"><circle cx="6" cy="8" r="2"/><circle cx="6" cy="16" r="2"/><circle cx="6" cy="24" r="2"/><circle cx="11" cy="13" r="2"/><circle cx="15" cy="19" r="2"/><circle cx="20" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><circle cx="20" cy="24" r="2"/></g><g fill="#34d399"><circle cx="27" cy="10" r="2"/><circle cx="27" cy="24" r="2"/></g></svg><span>N. Şener</span></a>
+<nav class="nav" aria-label="Site"><a href="index.html">Ana sayfa</a><a href="ag-saglik-kontrolu.html">Ağ kontrolü</a><a href="ai-otomasyon.html">AI otomasyon</a><a href="network-arac.html">Network Araç</a><a href="agentkit.html" aria-current="page">AgentKit</a><a href="linkler.html">Linkler</a><a href="iletisim.html">İletişim</a></nav></div></header>
+<main id="icerik">
+<div class="wrap"><div class="hero">
+<div><p class="eyebrow">Claude Code · OpenAI Codex · SKILL.md</p><h1>AgentKit Duo</h1><p class="lead"><strong>Stop keeping two sets of agent instructions.</strong> 12 skills and one shared <code>AGENTS.md</code> that both Claude Code and Codex read. Write your agent setup once.</p><div class="btns"><a class="btn pri" href="https://nsener.gumroad.com/l/agentkit-duo" rel="noopener">Buy on Gumroad</a><a class="btn" href="https://github.com/NecmettinSener/agentkit-duo-free" rel="noopener">Free skills on GitHub</a></div></div>
+<div class="art"><canvas class="dotart" data-motif="term" role="img" aria-label="Dot-art terminal prompt"></canvas></div>
+</div></div>
+<section><div class="wrap grid g3">
+<div class="card"><h3>One AGENTS.md</h3><p>Shared project rules. Codex reads it natively; Claude Code reads it through a one-line <code>CLAUDE.md</code> containing <code>@AGENTS.md</code>.</p></div>
+<div class="card"><h3>12 portable skills</h3><p>Each skill is a folder with a <code>SKILL.md</code>, loadable by both tools, at user level or per project.</p></div>
+<div class="card"><h3>Agent handoff</h3><p>Move a task from Claude Code to Codex (or back) partway through without re-explaining it.</p></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>What's inside</h2>
+<ol><li><code>codebase-onboarding</code> <span class="badge ok">free</span> — maps an unfamiliar repo (entry points, build and test commands, conventions) before any code changes.</li><li><code>systematic-debugging</code> <span class="badge ok">free</span> — reproduce, isolate, hypothesize, fix, and add a regression test.</li><li><code>commit-message</code> <span class="badge ok">free</span> — Conventional Commits from the staged diff, with a body that explains why.</li><li><code>tdd-loop</code> — red → green → refactor, one failing test at a time.</li><li><code>pr-review</code> — correctness, tests, security and readability, findings sorted by severity.</li><li><code>refactor-plan</code> — a staged refactor plan where every step leaves the build green.</li><li><code>security-scan</code> — secrets, injection, unsafe deserialization, auth gaps, risky dependencies.</li><li><code>test-gap-finder</code> — untested branches and risky code paths without coverage.</li><li><code>dependency-upgrade</code> — one dependency at a time, changelog read, tests after each step.</li><li><code>docs-sync</code> — finds where README and docs drifted from the code and proposes fixes.</li><li><code>release-notes</code> — user-facing notes from commits and PRs since the last tag.</li><li><code>agent-handoff</code> — writes a structured HANDOFF.md so the other agent picks up where the first stopped.</li></ol>
+<p class="muted">Plus: an editable <code>AGENTS.md</code>, a pointer <code>CLAUDE.md</code>, install scripts for macOS/Linux/WSL and Windows PowerShell, a README and a short quickstart.</p>
+</div></section>
+
+<section><div class="wrap grid g2">
+<div><h2>Who it's for</h2><ul class="dots">
+<li>Developers who use both Claude Code and OpenAI Codex, or are moving between them</li>
+<li>Small teams that want one checked-in agent setup instead of one per tool</li>
+<li>People who like skills but don't want to write and maintain 12 of them</li></ul></div>
+<div><h2>Who it's not for</h2><ul class="dots no">
+<li>If you only use one tool and are happy, the free repo is probably enough</li>
+<li>If you want a plugin marketplace, MCP servers or hosted anything: this is plain Markdown plus install scripts</li>
+<li>If you expect skills to make an agent infallible</li></ul></div>
+</div></section>
+
+<section><div class="wrap center">
+<h2>Try before you buy</h2>
+<p class="muted">Three skills — codebase-onboarding, systematic-debugging and commit-message — are free and MIT-licensed on GitHub.</p>
+<div class="btns" style="justify-content:center"><a class="btn" href="https://github.com/NecmettinSener/agentkit-duo-free" rel="noopener">agentkit-duo-free on GitHub</a><a class="btn pri" href="https://nsener.gumroad.com/l/agentkit-duo" rel="noopener">Get the full kit</a></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>FAQ</h2>
+<details><summary>Do I need both tools?</summary><p>No. Every skill works in either Claude Code or Codex. The “duo” part matters most if you use both.</p></details><details><summary>Where do the files go?</summary><p>Claude Code reads skills from ~/.claude/skills/ (user) or .claude/skills/ (project). Codex reads them from ~/.agents/skills/ or .agents/skills/. The included install scripts handle this, or you can copy the folders yourself.</p></details><details><summary>Why both a CLAUDE.md and an AGENTS.md?</summary><p>Codex reads AGENTS.md. A one-line CLAUDE.md containing @AGENTS.md lets Claude Code read the same rules on every version and gives you a place for Claude-only notes.</p></details><details><summary>Can my team use it?</summary><p>The license covers personal use and one team (one company or project group). Redistributing or reselling the kit is not allowed.</p></details><details><summary>What if it isn't useful?</summary><p>14-day refund, no questions asked: reply to your Gumroad receipt within 14 days.</p></details><details><summary>Will skills make my agent infallible?</summary><p>No. They make it more consistent, but you still review what your agent produces.</p></details>
+<p class="meta mt">Both tools change fast; the kit follows the official docs as of December 2026. Skills guide the agent; they don't guarantee a result.</p>
+</div></section>
+</main>
+<footer class="foot"><div class="in">
+<nav aria-label="Alt menü"><a href="index.html">Ana sayfa</a><a href="ag-saglik-kontrolu.html">Ağ kontrolü</a><a href="ai-otomasyon.html">AI otomasyon</a><a href="network-arac.html">Network Araç</a><a href="agentkit.html">AgentKit</a><a href="linkler.html">Linkler</a><a href="iletisim.html">İletişim</a></nav>
+<p>© 2026 Necmettin Şener · Bursa · <a href="mailto:contact@nsener.com">contact@nsener.com</a></p>
+</div></footer>
+</body>
+</html>

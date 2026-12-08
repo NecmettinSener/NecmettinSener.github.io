@@ -1,0 +1,15 @@
+{
+  "_aciklama": "Tek config dosyası. Boş bırakılan veya {YER_TUTUCU} içeren alanların bağlantıları sitede GÖRÜNMEZ. telefon: ülke koduyla, yalnız rakam (ör. 905xxxxxxxxx).",
+  "telefon": "{TELEFON}",
+  "email": "contact@nsener.com",
+  "linkedin": "{LINKEDIN_URL}",
+  "instagram": "{INSTAGRAM_URL}",
+  "github": "https://github.com/NecmettinSener",
+  "devto": "https://dev.to/necmettinsener",
+  "gumroad": "https://nsener.gumroad.com",
+  "hackernews": "{HN_URL}",
+  "bionluk": "{BIONLUK_URL}",
+  "fiverr": "{FIVERR_URL}",
+  "armut": "{ARMUT_URL}",
+  "esnafAiFiyat": "1.500 TL'den başlayan paketler"
+}

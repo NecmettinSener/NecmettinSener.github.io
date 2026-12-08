@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI ve iş otomasyonu — n8n, LLM, web scraping, Excel/Sheets | Necmettin Şener</title>
+<meta name="description" content="n8n ve LLM iş akışları, web'den veri toplama, Excel/Google Sheets otomasyonu ve esnaf için AI mesaj asistanı. Bursa'dan, uzaktan ve yerinde.">
+<link rel="canonical" href="https://necmettinsener.github.io/ai-otomasyon.html">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Necmettin Şener">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="AI ve iş otomasyonu — n8n, LLM, web scraping, Excel/Sheets | Necmettin Şener">
+<meta property="og:description" content="n8n ve LLM iş akışları, web'den veri toplama, Excel/Google Sheets otomasyonu ve esnaf için AI mesaj asistanı. Bursa'dan, uzaktan ve yerinde.">
+<meta property="og:url" content="https://necmettinsener.github.io/ai-otomasyon.html">
+<meta property="og:image" content="https://necmettinsener.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LocalBusiness", "ProfessionalService"], "@id": "https://necmettinsener.github.io/#isletme", "name": "Necmettin Şener — IT, Ağ ve AI Otomasyonu", "url": "https://necmettinsener.github.io/", "email": "contact@nsener.com", "image": "https://necmettinsener.github.io/assets/og.png", "logo": "https://necmettinsener.github.io/favicon.svg", "description": "Bursa merkezli yerinde ağ/Wi-Fi kontrolü, IT desteği ve AI/otomasyon hizmetleri.", "address": {"@type": "PostalAddress", "addressLocality": "Bursa", "addressCountry": "TR"}, "areaServed": [{"@type": "City", "name": "Bursa"}, {"@type": "City", "name": "Yalova"}, {"@type": "City", "name": "Kocaeli"}], "founder": {"@type": "Person", "name": "Necmettin Şener"}, "knowsLanguage": ["tr", "en"], "sameAs": ["https://github.com/NecmettinSener", "https://dev.to/necmettinsener", "https://nsener.gumroad.com"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "AI ve iş otomasyonu", "description": "n8n/LLM iş akışları, web scraping, Excel/Google Sheets otomasyonu.", "url": "https://necmettinsener.github.io/ai-otomasyon.html", "provider": {"@id": "https://necmettinsener.github.io/#isletme"}, "areaServed": [{"@type": "City", "name": "Bursa"}, {"@type": "City", "name": "Yalova"}, {"@type": "City", "name": "Kocaeli"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Esnaf için AI mesaj asistanı", "description": "WhatsApp/Instagram sık sorulan sorulara taslak cevap, randevu ve sipariş kaydı.", "url": "https://necmettinsener.github.io/ai-otomasyon.html#esnaf-ai", "provider": {"@id": "https://necmettinsener.github.io/#isletme"}, "areaServed": [{"@type": "City", "name": "Bursa"}, {"@type": "City", "name": "Yalova"}, {"@type": "City", "name": "Kocaeli"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hangi araçlarla çalışıyorsunuz?", "acceptedAnswer": {"@type": "Answer", "text": "İşe göre: n8n, Python, Google Apps Script, Excel/Power Query ve uygun LLM servisleri. Mümkünse sizin zaten kullandığınız araçların üstüne kurarım."}}, {"@type": "Question", "name": "Verilerim nereye gider?", "acceptedAnswer": {"@type": "Answer", "text": "Kurulumdan önce hangi verinin hangi servise gittiğini yazılı gösteririm. Gerekmeyen kişisel veriyi akışa sokmam; hassas veriler için yerel çözüm ya da maskeleme öneririm."}}, {"@type": "Question", "name": "AI asistanı müşteriye kendi başına cevap verir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Varsayılan kurulumda hayır: asistan taslak hazırlar, siz onaylayıp gönderirsiniz. Otomatik gönderim yalnız platform kurallarına uygun bir kurulumla ve sizin açık kararınızla açılır."}}, {"@type": "Question", "name": "Her siteden veri çeker misiniz?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Yalnız kamuya açık ya da erişim izniniz olan verilerle, sitenin kullanım koşullarına ve robots kurallarına uyarak çalışırım. Giriş duvarı, kişisel veri veya kopyalama yasağı olan içerik kapsam dışıdır."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="top"><div class="in"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="#a78bfa"><circle cx="6" cy="8" r="2"/><circle cx="6" cy="16" r="2"/><circle cx="6" cy="24" r="2"/><circle cx="11" cy="13" r="2"/><circle cx="15" cy="19" r="2"/><circle cx="20" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><circle cx="20" cy="24" r="2"/></g><g fill="#34d399"><circle cx="27" cy="10" r="2"/><circle cx="27" cy="24" r="2"/></g></svg><span>N. Şener</span></a>
+<nav class="nav" aria-label="Site menüsü"><a href="index.html">Ana sayfa</a><a href="ag-saglik-kontrolu.html">Ağ kontrolü</a><a href="ai-otomasyon.html" aria-current="page">AI otomasyon</a><a href="network-arac.html">Network Araç</a><a href="agentkit.html">AgentKit</a><a href="linkler.html">Linkler</a><a href="iletisim.html">İletişim</a></nav></div></header>
+<main id="icerik">
+<div class="wrap"><div class="hero">
+<div><p class="eyebrow">n8n · LLM · scraping · Excel/Sheets</p><h1>Tekrarlayan işi makineye verin</h1><p class="lead">Her gün elle kopyalanan tabloları, cevaplanan aynı soruları, toplanan aynı verileri <strong>küçük ve bakımı kolay otomasyonlara</strong> çeviririm. Önce tek iş, çalışınca sıradaki.</p><div class="btns"><a class="btn pri" data-link="email" data-subject="AI/otomasyon: ilk görüşme" href="mailto:contact@nsener.com?subject=AI/otomasyon%3A%20ilk%20g%C3%B6r%C3%BC%C5%9Fme">İşinizi anlatın</a><a class="btn" href="#esnaf-ai">Esnaf AI asistanı</a></div></div>
+<div class="art"><canvas class="dotart" data-motif="chat" role="img" aria-label="Noktalardan oluşan konuşma balonu"></canvas></div>
+</div></div>
+<section><div class="wrap">
+<h2>Neler yapıyorum?</h2>
+<div class="grid g3">
+<div class="card"><h3>n8n / LLM iş akışları</h3><ul class="dots"><li>Form, e-posta veya mesajdan gelen talebi tabloya ve bildirime çevirme</li><li>Belge, teklif ve e-postaları özetleme, sınıflandırma</li><li>Raporların belirli saatte hazırlanıp gönderilmesi</li></ul></div>
+<div class="card"><h3>Web'den veri toplama</h3><ul class="dots"><li>Fiyat, ilan, stok veya duyuru takibi</li><li>Değişince haber veren basit izleyiciler</li><li>Kamuya açık veriyle, site koşullarına uyarak</li></ul></div>
+<div class="card"><h3>Excel / Google Sheets</h3><ul class="dots"><li>Dağınık dosyaları tek tabloda birleştirme ve temizleme</li><li>Tek tıkla rapor, grafik ve PDF</li><li>Apps Script, Power Query veya Python ile</li></ul></div>
+</div></div></section>
+
+<section id="esnaf-ai"><div class="wrap grid g2">
+<div>
+<p class="eyebrow">Paket</p>
+<h2>Esnaf için AI mesaj asistanı</h2>
+<p class="lead">"Kaça kadar açıksınız?", "Fiyatı ne?", "Yarın 3'e yer var mı?" Her gün aynı sorular. Asistan bunlara <strong>taslak cevap</strong> hazırlar, randevu ve siparişleri bir tabloya kaydeder.</p>
+<div class="btns"><a class="btn pri" data-link="email" data-subject="Esnaf AI mesaj asistanı" href="mailto:contact@nsener.com?subject=Esnaf%20AI%20mesaj%20asistan%C4%B1">Bilgi al</a><a class="btn ok" data-link="telefon" data-wa-text="Merhaba, esnaf AI mesaj asistanı hakkında bilgi almak istiyorum." href="#" hidden rel="noopener">WhatsApp</a></div>
+</div>
+<div class="card hl">
+<h3>Paket içeriği</h3>
+<ul class="dots">
+<li>WhatsApp ve Instagram'da sık sorulan sorular için hazır cevap seti (sizin bilgilerinizle)</li>
+<li>Gelen mesaja AI ile taslak cevap; gönderme kararı sizde</li>
+<li>Randevu / sipariş kaydı: Google Sheets veya Excel tablosuna</li>
+<li>Kurulum, kısa kullanım eğitimi ve kullanım notu</li>
+</ul>
+<p class="price"><small>paket fiyatı</small><span data-text="esnafAiFiyat">Fiyat için yazın</span></p>
+<p class="meta">Uygun işletmeler: kuaför, kafe, restoran, butik, servis, eczane gibi mesajla çalışan işletmeler.</p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Süreç</h2>
+<ol class="steps">
+<li><b>Kısa görüşme</b>Hangi iş elle yapılıyor, ne sıklıkla, kim yapıyor?</li>
+<li><b>Yazılı kapsam</b>Ne otomatikleşecek, hangi veri nereye gidecek, fiyat ve teslim tarihi.</li>
+<li><b>İlk sürüm</b>Önce küçük ve çalışan bir akış; sizin gerçek örneklerinizle denenir.</li>
+<li><b>Teslim</b>Kullanım notu, erişimler sizde; nasıl durdurulacağı yazılı.</li>
+</ol></div></section>
+
+<section><div class="wrap">
+<h2>Sık sorulan sorular</h2>
+<details><summary>Hangi araçlarla çalışıyorsunuz?</summary><p>İşe göre: n8n, Python, Google Apps Script, Excel/Power Query ve uygun LLM servisleri. Mümkünse sizin zaten kullandığınız araçların üstüne kurarım.</p></details><details><summary>Verilerim nereye gider?</summary><p>Kurulumdan önce hangi verinin hangi servise gittiğini yazılı gösteririm. Gerekmeyen kişisel veriyi akışa sokmam; hassas veriler için yerel çözüm ya da maskeleme öneririm.</p></details><details><summary>AI asistanı müşteriye kendi başına cevap verir mi?</summary><p>Varsayılan kurulumda hayır: asistan taslak hazırlar, siz onaylayıp gönderirsiniz. Otomatik gönderim yalnız platform kurallarına uygun bir kurulumla ve sizin açık kararınızla açılır.</p></details><details><summary>Her siteden veri çeker misiniz?</summary><p>Hayır. Yalnız kamuya açık ya da erişim izniniz olan verilerle, sitenin kullanım koşullarına ve robots kurallarına uyarak çalışırım. Giriş duvarı, kişisel veri veya kopyalama yasağı olan içerik kapsam dışıdır.</p></details>
+</div></section>
+</main>
+<footer class="foot"><div class="in">
+<nav aria-label="Alt menü"><a href="index.html">Ana sayfa</a><a href="ag-saglik-kontrolu.html">Ağ kontrolü</a><a href="ai-otomasyon.html">AI otomasyon</a><a href="network-arac.html">Network Araç</a><a href="agentkit.html">AgentKit</a><a href="linkler.html">Linkler</a><a href="iletisim.html">İletişim</a></nav>
+<p>© 2026 Necmettin Şener · Bursa · <a href="mailto:contact@nsener.com">contact@nsener.com</a></p>
+</div></footer>
+</body>
+</html>
